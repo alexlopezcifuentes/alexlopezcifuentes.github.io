@@ -24,7 +24,7 @@ I came to Earth observation through industry rather than straight from academia.
 
 The PhD, at the [Video Processing and Understanding Lab](http://www-vpu.eps.uam.es/) of the Universidad Autónoma de Madrid, circled one recurring idea. **Context** is an underused signal in visual recognition, by which I mean the semantics of what surrounds an object and not only the object itself. That thread runs through my work on scene recognition, multi-camera pedestrian detection, knowledge distillation and the explainability of deep visual models. Before it I read the [IPCV Erasmus Mundus master's](https://ipcv.eu/) across Budapest, Bordeaux and Madrid, and trained originally as a telecommunications engineer.
 
-I review for IEEE Transactions on Pattern Analysis and Machine Intelligence, IEEE Transactions on Image Processing, IEEE Transactions on Circuits and Systems for Video Technology, and Elsevier Pattern Recognition.
+I review for IEEE Transactions on Pattern Analysis and Machine Intelligence, IEEE Transactions on Image Processing, IEEE Transactions on Circuits and Systems for Video Technology and Elsevier Pattern Recognition, and for conferences such as CVPR and NeurIPS.
 
 Research interests
 ======
