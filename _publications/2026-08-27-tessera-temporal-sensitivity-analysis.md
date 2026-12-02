@@ -1,16 +1,16 @@
 ---
 title: "Temporal Sensitivity Analysis of Tessera Embeddings"
 collection: publications
-category: preprints
+category: manuscripts
 permalink: /publication/2026-tessera-temporal-sensitivity-analysis/
-excerpt: 'A controlled study of how Tessera foundation-model embeddings degrade as the observation window shrinks from a full year to a single day, evaluated on LUCAS, DynamicEarthNet and PASTIS-R.'
+excerpt: 'A controlled study of how Tessera foundation-model embeddings degrade as the observation window shrinks from a full year to a single day, evaluated on LUCAS, DynamicEarthNet and PASTIS-R. Accepted for publication in IEEE JSTARS.'
 date: 2026-08-27
-venue: 'arXiv preprint arXiv:2608.27175'
+venue: 'IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (to appear)'
 paperurl: 'https://arxiv.org/abs/2608.27175'
-citation: 'Julia Guerrero-Viu, Alex López-Cifuentes, Ignacio Pérez-Villar, Fabio Pacifici. (2026). &quot;Temporal Sensitivity Analysis of Tessera Embeddings.&quot; <i>arXiv:2608.27175</i>.'
+citation: 'Julia Guerrero-Viu, Alex López-Cifuentes, Ignacio Pérez-Villar, Fabio Pacifici. (2026). &quot;Temporal Sensitivity Analysis of Tessera Embeddings.&quot; <i>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</i>. To appear. Preprint: arXiv:2608.27175.'
 ---
 
-Full-length version of the [MORSE workshop extended abstract](/publication/2026-tessera-temporal-sensitivity/) presented at CVPR 2026.
+Accepted for publication in the *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* (JSTARS). The [arXiv preprint](https://arxiv.org/abs/2608.27175) carries the accepted version. This is the full-length version of the [MORSE workshop extended abstract](/publication/2026-tessera-temporal-sensitivity/) presented at CVPR 2026.
 
 The strongest Earth observation foundation models build their embeddings from a full year of observations, which sits badly with applications that need land-use and land-cover maps updated often. We keep the [Tessera](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_TESSERA_Temporal_Embeddings_of_Surface_Spectra_for_Earth_Representation_and_CVPR_2026_paper.html) encoder frozen and recompute its embeddings over shrinking observation windows, from a year down to a single day, feeding them to a linear probe and a UNet segmentation head and benchmarking against from-scratch networks on LUCAS, DynamicEarthNet and PASTIS-R.
 

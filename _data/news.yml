@@ -22,6 +22,21 @@
 # Cuantas se muestran en la portada se controla con `limit` en la llamada a
 # _includes/news.html dentro de _pages/about.md.
 
+- date: 2026-12-02
+  text: >-
+    [*Temporal Sensitivity Analysis of Tessera Embeddings*](/publication/2026-tessera-temporal-sensitivity-analysis/)
+    accepted for publication in **IEEE JSTARS**, the IEEE Journal of Selected
+    Topics in Applied Earth Observations and Remote Sensing. The
+    [arXiv preprint](https://arxiv.org/abs/2608.27175) now carries the
+    accepted version.
+
+- date: 2026-11-26
+  text: >-
+    New preprint on arXiv.
+    [*Analemma ∞: A Temporal Benchmark for Geospatial Foundation Models*](/publication/2026-analemma-temporal-benchmark/)
+    compares geospatial foundation models on six Sentinel-2 datasets with
+    season-long time series, all under a single frozen-encoder protocol.
+
 - date: 2026-10-19
   text: >-
     [*Evaluation of Agentic Autoresearch in an Earth Observation Benchmark*](/publication/2026-agentic-autoresearch-eo-benchmark/)
